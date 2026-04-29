@@ -1,0 +1,44 @@
+.card {
+  display: flex;
+  background: white;
+  margin-bottom: 15px;
+  padding: 15px;
+  border-radius: 4px;
+}
+
+.card img {
+  width: 120px;
+  height: 120px;
+  object-fit: contain;
+}
+
+/* Details */
+.details {
+  margin-left: 20px;
+}
+
+.price {
+  color: green;
+  font-weight: bold;
+}
+
+/* Quantity */
+.qty {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.qty button {
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+/* Remove */
+.remove {
+  background: none;
+  border: none;
+  color: red;
+  cursor: pointer;
+}

@@ -1,0 +1,74 @@
+/* .navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    background: rgb(136, 30, 30);
+    color: white;
+}
+.navbar a{
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    
+} */
+
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #2874f0;
+  padding: 10px 20px;
+  color: white;
+}
+
+/* Logo */
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Search Bar */
+.searchBox {
+  flex: 1;
+  margin: 0 20px;
+  display: flex;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  outline: none;
+  border-radius: 2px 0 0 2px;
+}
+
+.searchBtn {
+  background: #48659f;
+  border: none;
+  padding: 8px 15px;
+  cursor: pointer;
+  border-radius: 0 2px 2px 0;
+}
+
+/* Right Menu */
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.menuItem {
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.loginBtn {
+  background: white;
+  color: #2874f0;
+  padding: 5px 15px;
+  border-radius: 2px;
+  font-weight: 500;
+  cursor: pointer;
+}
